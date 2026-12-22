@@ -2,40 +2,28 @@
 
 **Desenvolvedor mobile Android** · Brasil 🇧🇷
 
-Construo apps Android práticos para o dia a dia — com foco em simplicidade, clareza e uma experiência direta para quem usa.
+Construo apps Android em **Python + Kivy** — simples, diretos e fáceis de usar.
 
-## Sobre mim
+## 📱 Minha Carteira
 
-- 📱 Desenvolvimento de apps Android com **Python e Kivy**
-- 🛠️ Atualmente focado no **Minha Carteira**, meu app de controle financeiro pessoal
-- 🌱 Sempre aprendendo com projetos reais: ideia → protótipo → build → release
-- 🎯 Interesse em apps úteis, bem apresentados e fáceis de instalar e usar
+Meu projeto atual: um app de controle financeiro pessoal para acompanhar ganhos e gastos, com metas mensais, parcelas, fluxo de caixa e exportação em PDF e Excel.
 
-## Projeto em destaque
+[![Baixar APK](https://img.shields.io/github/v/release/jegbk/minha-carteira-apk?style=for-the-badge&label=Baixar%20APK&color=2ea44f)](https://github.com/jegbk/minha-carteira-apk/releases/latest)
+[![Última versão](https://img.shields.io/github/release-date/jegbk/minha-carteira-apk?style=for-the-badge&label=%C3%BAltima%20vers%C3%A3o&color=informational)](https://github.com/jegbk/minha-carteira-apk/releases)
 
-### 📱 Minha Carteira
+## 🛠️ Ferramentas
 
-App Android de controle financeiro pessoal para acompanhar receitas e despesas de forma simples, direto do celular.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Kivy](https://img.shields.io/badge/Kivy-5C9E31?style=flat-square)
+![Buildozer](https://img.shields.io/badge/Buildozer-FF6F00?style=flat-square)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-- **Baixar o APK:** [download da versão mais recente](https://github.com/jegbk/minha-carteira-apk/releases/latest/download/Minha-Carteira.apk)
-- **Repositório público:** [jegbk/minha-carteira-apk](https://github.com/jegbk/minha-carteira-apk)
-- **Código-fonte:** mantido em repositório privado, por ser um projeto pessoal em desenvolvimento
+## 📬 Contato
 
-> Quer testar o app? Baixe o APK na página de releases acima e siga as instruções de instalação no README do repositório.
-
-## Tecnologias
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Kivy](https://img.shields.io/badge/Kivy-5C9E31?style=for-the-badge)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black)
-![Buildozer](https://img.shields.io/badge/Buildozer-FF6F00?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-## Contato
-
-- 💼 GitHub: [@jegbk](https://github.com/jegbk)
+- GitHub: [@jegbk](https://github.com/jegbk)
+- Encontrou um bug no Minha Carteira? Abra uma [issue](https://github.com/jegbk/minha-carteira-apk/issues).
 
 ---
 
-Obrigado pela visita! Se você testou o Minha Carteira, fico feliz em saber sua impressão — sugestões e relatos de uso são muito bem-vindos.
+<sub>Obrigado pela visita! Se você testou o Minha Carteira, sugestões e relatos de uso são muito bem-vindos.</sub>
