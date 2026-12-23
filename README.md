@@ -6,10 +6,14 @@ Construo apps Android em **Python + Kivy** — simples, diretos e fáceis de usa
 
 ## 📱 Minha Carteira
 
-Meu projeto atual: um app de controle financeiro pessoal para acompanhar ganhos e gastos, com metas mensais, parcelas, fluxo de caixa e exportação em PDF e Excel.
+Meu projeto atual: um app de controle financeiro pessoal para acompanhar ganhos e gastos, com metas mensais, orçamentos por categoria, parcelas e recorrências, fluxo de caixa, investimentos e exportação em PDF e Excel. Os dados ficam no próprio celular, sem cadastro.
 
 [![Baixar APK](https://img.shields.io/github/v/release/jegbk/minha-carteira-apk?style=for-the-badge&label=Baixar%20APK&color=2ea44f)](https://github.com/jegbk/minha-carteira-apk/releases/latest)
 [![Última versão](https://img.shields.io/github/release-date/jegbk/minha-carteira-apk?style=for-the-badge&label=%C3%BAltima%20vers%C3%A3o&color=informational)](https://github.com/jegbk/minha-carteira-apk/releases)
+
+- ⬇️ [Baixar e instalar](https://github.com/jegbk/minha-carteira-apk#readme)
+- 🔒 [Política de privacidade](https://github.com/jegbk/minha-carteira-apk/blob/main/PRIVACIDADE.md)
+- 🐛 [Relatar um bug ou sugerir uma melhoria](https://github.com/jegbk/minha-carteira-apk/issues/new/choose)
 
 ## 🛠️ Ferramentas
 
@@ -18,11 +22,12 @@ Meu projeto atual: um app de controle financeiro pessoal para acompanhar ganhos 
 ![Buildozer](https://img.shields.io/badge/Buildozer-FF6F00?style=flat-square)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 ## 📬 Contato
 
 - GitHub: [@jegbk](https://github.com/jegbk)
-- Encontrou um bug no Minha Carteira? Abra uma [issue](https://github.com/jegbk/minha-carteira-apk/issues).
+- Encontrou um bug no Minha Carteira? Abra uma [issue](https://github.com/jegbk/minha-carteira-apk/issues/new/choose).
 
 ---
 
