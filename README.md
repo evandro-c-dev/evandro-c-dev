@@ -8,12 +8,12 @@ Construo apps Android em **Python + Kivy** — simples, diretos e fáceis de usa
 
 Meu projeto atual: um app de controle financeiro pessoal para acompanhar ganhos e gastos, com metas mensais, orçamentos por categoria, parcelas e recorrências, fluxo de caixa, investimentos e exportação em PDF e Excel. Os dados ficam no próprio celular, sem cadastro.
 
-[![Baixar APK](https://img.shields.io/github/v/release/jegbk/minha-carteira-apk?style=for-the-badge&label=Baixar%20APK&color=2ea44f)](https://github.com/jegbk/minha-carteira-apk/releases/latest)
-[![Última versão](https://img.shields.io/github/release-date/jegbk/minha-carteira-apk?style=for-the-badge&label=%C3%BAltima%20vers%C3%A3o&color=informational)](https://github.com/jegbk/minha-carteira-apk/releases)
+[![Baixar APK](https://img.shields.io/github/v/release/evandro-c-dev/minha-carteira-apk?style=for-the-badge&label=Baixar%20APK&color=2ea44f)](https://github.com/evandro-c-dev/minha-carteira-apk/releases/latest)
+[![Última versão](https://img.shields.io/github/release-date/evandro-c-dev/minha-carteira-apk?style=for-the-badge&label=%C3%BAltima%20vers%C3%A3o&color=informational)](https://github.com/evandro-c-dev/minha-carteira-apk/releases)
 
-- ⬇️ [Baixar e instalar](https://github.com/jegbk/minha-carteira-apk#readme)
-- 🔒 [Política de privacidade](https://github.com/jegbk/minha-carteira-apk/blob/main/PRIVACIDADE.md)
-- 🐛 [Relatar um bug ou sugerir uma melhoria](https://github.com/jegbk/minha-carteira-apk/issues/new/choose)
+- ⬇️ [Baixar e instalar](https://github.com/evandro-c-dev/minha-carteira-apk#readme)
+- 🔒 [Política de privacidade](https://github.com/evandro-c-dev/minha-carteira-apk/blob/main/PRIVACIDADE.md)
+- 🐛 [Relatar um bug ou sugerir uma melhoria](https://github.com/evandro-c-dev/minha-carteira-apk/issues/new/choose)
 
 ## 🛠️ Ferramentas
 
@@ -26,8 +26,8 @@ Meu projeto atual: um app de controle financeiro pessoal para acompanhar ganhos 
 
 ## 📬 Contato
 
-- GitHub: [@jegbk](https://github.com/jegbk)
-- Encontrou um bug no Minha Carteira? Abra uma [issue](https://github.com/jegbk/minha-carteira-apk/issues/new/choose).
+- GitHub: [@evandro-c-dev](https://github.com/evandro-c-dev)
+- Encontrou um bug no Minha Carteira? Abra uma [issue](https://github.com/evandro-c-dev/minha-carteira-apk/issues/new/choose).
 
 ---
 
