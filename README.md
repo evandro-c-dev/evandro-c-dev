@@ -13,7 +13,7 @@ programo e testo.
 Meu projeto de estudo atual: um app Android de controle financeiro
 pessoal, feito em Python + Kivy. Começou como exercício para aprender e
 hoje eu uso no dia a dia para acompanhar ganhos, gastos, parcelas,
-investimentos e quanto tenho em cada conta. Os dados ficam só no aparelho, sem cadastro.
+cartões e faturas, aplicações e quanto tenho em cada conta. Os dados ficam só no aparelho, sem cadastro.
 
 - [Baixar o APK](https://github.com/evandro-c-dev/minha-carteira-apk/releases/latest)
 - [Privacidade](https://github.com/evandro-c-dev/minha-carteira-apk/blob/main/PRIVACIDADE.md)
